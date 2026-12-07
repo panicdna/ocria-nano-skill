@@ -1,0 +1,17 @@
+{
+  "name": "ocria-nano-skill",
+  "owner": {
+    "name": "panicdna"
+  },
+  "plugins": [
+    {
+      "name": "ocria-nano-skill",
+      "source": "./",
+      "description": "PDF to Markdown/JSON conversion skill using liteparse (lit CLI) and the ocria-nano OCR model.",
+      "version": "0.1.0"
+    }
+  ],
+  "metadata": {
+    "description": "Claude Code plugin marketplace for the liteparse-pdf skill (PDF to Markdown/JSON with ocria-nano OCR)."
+  }
+}
