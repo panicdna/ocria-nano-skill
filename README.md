@@ -38,10 +38,33 @@ lit models pull ocria-nano
 Known limits: charts can be converted into fake tables of axis ticks, figures are referenced but not saved,
 math is mostly plain text, and accented letters can be split. See the skill for details.
 
+## Licenses
+
+This repository bundles **no model weights and no `liteparse` code**; the skill only tells Claude how to
+install and run them. Each piece keeps its own license:
+
+| Component | License | Notes |
+| --- | --- | --- |
+| This plugin (skill text, manifests) | not yet specified | no `LICENSE` file for the plugin itself |
+| `ocria-nano` model (OCRia-nano-1, LlamaIndex, Inc.) | OCRia-nano-1 Model License (modified OpenRAIL-M), **not open source** | full text in [`licenses/OCRia-nano-1-LICENSE.txt`](licenses/OCRia-nano-1-LICENSE.txt) |
+| `liteparse` | Apache License 2.0 | https://github.com/run-llama/liteparse |
+| ONNX Runtime | MIT | downloaded together with the model |
+
+> **Commercial-use restriction (OCRia-nano-1, Attachment A §2).** Use of the model or its output is not permitted
+> if you, your employer, or the entity you are affiliated with had more than US$2,000,000 gross revenue in the prior
+> year, or has raised more than US$2,000,000 in equity or debt funding, **unless your use is limited to personal use or
+> Research Purposes**. It is also not permitted as part of a Competing Service (document parsing / OCR) regardless of
+> size. Read the full license before using `ocria-nano` for work. For broader use, contact LlamaIndex
+> (https://www.llamaindex.ai/contact). If the license does not allow your use, run with `--no-ocr` for text-layer
+> PDFs or `--ocr-backend tesseract` instead.
+
+Model source: https://huggingface.co/llamaindex/OCRia-nano-1
+
 ## Layout
 
 ```text
 .claude-plugin/plugin.json        plugin manifest
 .claude-plugin/marketplace.json   single-plugin marketplace (source: ./)
 skills/liteparse-pdf/SKILL.md     the skill
+licenses/OCRia-nano-1-LICENSE.txt verbatim model license (third-party notice)
 ```

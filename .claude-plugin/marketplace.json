@@ -8,7 +8,7 @@
       "name": "ocria-nano-skill",
       "source": "./",
       "description": "PDF to Markdown/JSON conversion skill using liteparse (lit CLI) and the ocria-nano OCR model.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ],
   "metadata": {

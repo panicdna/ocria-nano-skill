@@ -15,6 +15,16 @@ allowed-tools: Bash, Read
 - DRM·암호가 걸린 PDF 는 변환되지 않을 수 있다. 이 경우 사용자에게 알리고 다른 방법을 안내한다.
 - 변환 결과는 원본을 수정하지 않는다. 출력은 항상 별도 파일로 쓴다.
 
+## 0. 라이선스 확인 (모델을 받기 전에)
+
+`ocria-nano` 모델은 오픈소스가 아니라 OCRia-nano-1 Model License(수정된 OpenRAIL-M, LlamaIndex)를 따른다.
+**본인·소속 기관의 전년도 매출 또는 누적 투자·차입이 200만 달러를 넘으면 개인 사용·연구 목적 외에는 사용할 수 없고,
+규모와 무관하게 문서 파싱/OCR 경쟁 서비스에는 쓸 수 없다**(원문: 이 플러그인의 `licenses/OCRia-nano-1-LICENSE.txt`, Attachment A).
+
+- `lit models pull ocria-nano`를 처음 실행하기 전에 사용자에게 이 조건을 알리고, 업무·회사 용도라면 허용 여부를 확인받는다. 확인 없이 모델을 받지 않는다.
+- 허용되지 않거나 불확실하면 모델을 받지 않는다. 텍스트 레이어 PDF 는 `--no-ocr`, 스캔본은 `--ocr-backend tesseract`를 쓴다.
+- `liteparse`(Apache-2.0), ONNX Runtime(MIT)은 별도 라이선스이며 위 제한과 무관하다.
+
 ## 1. 설치 확인 (처음 한 번)
 
 ```bash
